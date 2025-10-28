@@ -1,0 +1,4 @@
+1. Wyświetli w konsoli "Ciepło"
+2. Wyświetli w konsoli "Zimno"
+3. Ponieważ musi brac pod uwagę najważniejsze warunki
+4. Najpierw weźmie pod uwagę warunek >20 i wyświetli od razu ciepło w przypadku gdy będzie 30 stopni, a gdyby było pierwsze >30 to wtedy napisze "Gorąco"
